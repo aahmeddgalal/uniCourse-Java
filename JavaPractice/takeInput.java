@@ -8,5 +8,6 @@ public class takeInput {
     System.out.println("Enter your name: ");
     String name = input.nextLine();
     System.out.println(name);
+    input.close();
   }
 }

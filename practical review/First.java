@@ -7,7 +7,7 @@ public class First {
         double math = 85.5;
         double physics = 90;
         double programming = 95;
-
+        // this should have been something
         double total = math + physics + programming;
         double average = total / 3;
 

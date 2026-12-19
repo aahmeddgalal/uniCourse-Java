@@ -8,6 +8,6 @@ public class Stringbuilder {
     sb.reverse();
 
     String sentence = sb.toString();
-    System.out.println(sentence);
+    System.out.println(sentence.toUpperCase());
   }
 }
